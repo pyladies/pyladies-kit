@@ -61,6 +61,16 @@ if personal preferences change.
 
 ## Historical Winners
 
+### 2026
+
+* [Hwayoung Cha](https://www.linkedin.com/in/hwayoung-cha/)
+* [María José Molina-Contreras](https://www.linkedin.com/in/mjmolinacontreras/)
+* [Denny Perez](https://www.linkedin.com/in/dennyperez18/)
+* [Fay Shaw](https://www.linkedin.com/in/fayshaw/)
+
+Check out the [blog post](https://pyladies.com/blog/Celebrating-the-Winners-of-the-Outstanding-PyLady-Awards-for-2026/outstanding-pylady-winners/)
+that honors our 2026 winners!
+
 ### 2025
 
 * [Anwesha Das](https://www.linkedin.com/in/anwesha-das-1247121a2/)
